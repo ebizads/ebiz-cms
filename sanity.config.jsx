@@ -60,7 +60,7 @@ export default defineConfig({
   icon: MyCustomLogo,
 
   projectId: '7l9hdg4d',
-  dataset: 'production',
+  dataset: 'development',
 
   plugins: [structureTool(), visionTool()],
 

@@ -11,13 +11,13 @@ export default defineType({
       type: 'string',
     }),
 
-    defineField({
-      name: 'icon',
-      title: 'SVG Icon Markup',
-      type: 'text',
-      description: 'Paste the SVG markup here.',
-      rows: 6,
-    }),
+    // defineField({
+    //   name: 'icon',
+    //   title: 'SVG Icon Markup',
+    //   type: 'text',
+    //   description: 'Paste the SVG markup here.',
+    //   rows: 6,
+    // }),
 
     defineField({
       name: 'mainImage',
